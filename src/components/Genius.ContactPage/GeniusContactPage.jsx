@@ -61,19 +61,15 @@ export default function GeniusContactPage() {
             </Heading>
 
             <form onSubmit={handleSubmit(onSubmit)}>
-                <HStack pt={10} spacing={5} display={{ xl: 'flex', lg: 'block' }}>
+                <HStack pt={10} spacing={5} display={{ xl: 'flex', lg: 'block' }} >
                     <FormControl isRequired>
                         <FormLabel color={'white'}>Name</FormLabel>
                         <Input {...register('username')} disabled={load} placeholder='Ismingizni kiriting' />
                         {errors.username && <p className='text-red-500'>{errors.username.kursnomi}</p>}
                     </FormControl>
 
-                    {/* <FormControl isRequired py={{ lg: 5, xl: 0 }}>
-                        <FormLabel color={'white'}>Phone Number</FormLabel>
-                        <PhoneInput />
-                        {errors.phone && <p className='text-red-500'>{errors.phone}</p>}
-                    </FormControl> */}
-                   <FormControl isRequired>
+                  
+                   <FormControl isRequired py={10}>
   <FormLabel color="white">Telefon raqami</FormLabel>
   <Input
     type="tel"                               
