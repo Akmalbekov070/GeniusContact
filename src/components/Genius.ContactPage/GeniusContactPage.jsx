@@ -67,8 +67,32 @@ export default function GeniusContactPage() {
                         <Input {...register('username')} disabled={load} placeholder='Ismingizni kiriting' />
                         {errors.username && <p className='text-red-500'>{errors.username.kursnomi}</p>}
                     </FormControl>
-{/* 
-                  phone/ */}
+
+                    {/* <FormControl isRequired py={{ lg: 5, xl: 0 }}>
+                        <FormLabel color={'white'}>Phone Number</FormLabel>
+                        <PhoneInput />
+                        {errors.phone && <p className='text-red-500'>{errors.phone}</p>}
+                    </FormControl> */}
+                   <FormControl isRequired>
+  <FormLabel color="white">Telefon raqami</FormLabel>
+  <Input
+    type="tel"                               
+    placeholder="Telefon raqamingizni kiriting"
+    disabled={load}
+    {...register('phone', {
+      required: 'Telefon raqami majburiy',   
+      pattern: {
+        value: /^\+?\d{7,15}$/,            
+        message: 'Raqam noto‘g‘ri formatda'
+      }
+    })}
+  />
+  {errors.phone && (
+    <p className="text-red-500">{errors.phone.message}</p> 
+  )}
+</FormControl>
+
+                    
 
                     <FormControl>
                         <FormLabel color={'white'}>Course Name</FormLabel>
