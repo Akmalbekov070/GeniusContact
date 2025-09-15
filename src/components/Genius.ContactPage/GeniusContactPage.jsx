@@ -56,23 +56,25 @@ export default function GeniusContactPage() {
     };
   return (
      <Box w={'full'} h={'670px'}  bg={'black'} pt={32}  px={{ xl: '150px', base: '50px' }} >
-            <Heading color={'white'} fontFamily={'serif'}>
-                You can leave your request here
+            <Heading color={'white'} textAlign={'center'} fontSize={{base:'20px'}}  fontFamily={'serif'}>
+               📚 Bilim sari ilk qadamni bugun qo‘ying! 
+📲 Hoziroq ro‘yxatdan o‘ting☎️
             </Heading>
 
             <form onSubmit={handleSubmit(onSubmit)}>
                 <HStack pt={10} spacing={5} display={{ xl: 'flex', lg: 'block' }} >
                     <FormControl isRequired>
-                        <FormLabel color={'white'}>Name</FormLabel>
-                        <Input {...register('username')} disabled={load} placeholder='Ismingizni kiriting' />
+                        <FormLabel color={'yellow.600'}>Name</FormLabel>
+                        <Input {...register('username')} color={'blue'} disabled={load} placeholder='Ismingizni kiriting' />
                         {errors.username && <p className='text-red-500'>{errors.username.kursnomi}</p>}
                     </FormControl>
 
                   
                    <FormControl isRequired py={10}>
-  <FormLabel color="white">Telefon raqami</FormLabel>
+  <FormLabel color="yellow.600">Telefon raqami</FormLabel>
   <Input
-    type="tel"                               
+    type="tel" 
+    color={'blue'}                              
     placeholder="Telefon raqamingizni kiriting"
     disabled={load}
     {...register('phone', {
@@ -91,8 +93,8 @@ export default function GeniusContactPage() {
                     
 
                     <FormControl>
-                        <FormLabel color={'white'}>Course Name</FormLabel>
-                        <Input {...register('kursnomi')} color={'white'} placeholder='Kursni Yozing' disabled={load} />
+                        <FormLabel color={'yellow.600'}>Course Name</FormLabel>
+                        <Input {...register('kursnomi')} color={'blue'} placeholder='Kursni Yozing' disabled={load} />
                     </FormControl>
 
                     <Button disabled={load} color={'white'} bg={'yellow.600'} type='submit' colorScheme='blue' width='full' mt={8}>
