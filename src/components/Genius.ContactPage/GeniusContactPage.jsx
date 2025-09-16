@@ -1,6 +1,6 @@
 import React, { useState } from 'react'
 import Link from 'next/link';
-import { Box, Button, FormControl, FormLabel, Heading, HStack, Input, VStack } from '@chakra-ui/react';
+import { Box, Button, FormControl, FormLabel, Heading, HStack, Image, Input, VStack } from '@chakra-ui/react';
 import { useForm,Controller } from 'react-hook-form';
 import { formSchema } from '@/lib/validation';
 import PhoneInput from 'react-phone-input-2';
@@ -56,6 +56,17 @@ export default function GeniusContactPage() {
     };
   return (
      <Box w={'full'} h={'670px'}  bg={'black'} pt={32}  px={{ xl: '150px', base: '50px' }} >
+        <Box  w={'100%'} display={'flex'}
+                            alignItems={'center'}
+                            justifyContent={'center'}>
+
+        <Image     
+							w={24}
+							src='https://i.postimg.cc/SxydV0n1/removal-ai-e2c59107-02d4-4e7b-a4bc-dd5d9d16f024-photo-2024-11-04-10-22-39.png'
+							alt='Image Genius'
+                           
+						/>
+        </Box>
             <Heading color={'white'} textAlign={'center'} fontSize={{base:'20px'}}  fontFamily={'serif'}>
                📚 Bilim sari ilk qadamni bugun qo‘ying! 
 📲 Hoziroq ro‘yxatdan o‘ting☎️
