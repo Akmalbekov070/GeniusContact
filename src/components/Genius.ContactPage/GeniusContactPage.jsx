@@ -55,11 +55,10 @@ export default function GeniusContactPage() {
         });
     };
   return (
-     <Box w={'full'} h={'670px'}  bg={'black'} pt={32}  px={{ xl: '150px', base: '50px' }} >
+     <Box w={'full'} h={'700px'}  bg={'black'} pt={{xl:32, base:0}}  px={{ xl: '150px', base: '50px' }} >
         <Box  w={'100%'} display={'flex'}
                             alignItems={'center'}
                             justifyContent={'center'}>
-
         <Image     
 							w={24}
 							src='https://i.postimg.cc/SxydV0n1/removal-ai-e2c59107-02d4-4e7b-a4bc-dd5d9d16f024-photo-2024-11-04-10-22-39.png'
